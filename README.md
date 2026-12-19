@@ -28,7 +28,7 @@ more [in review](https://github.com/libreswan/libreswan/pulls?q=is%3Apr+author%3
 | project | stack |
 |---|---|
 | [minilang-compiler](https://github.com/mighty-baseplate/minilang-compiler) — six-phase compiler for a c-like language: lex → parse → semantic → tac → optimize → codegen, with a graphviz parse-tree visualizer | c · flex · bison |
-| [epson-m105-aur](https://github.com/mighty-baseplate/epson-m105-aur) — packaged the epson m105 printer driver for the arch user repository after official channels dropped it (since merged into another package) | pkgbuild · bash |
+| [epson-m105-aur](https://github.com/mighty-baseplate/epson-m105-aur) — wrote and published the arch user repository package for the epson m105 printer driver; consolidated by arch staff into the main epson m100/m105/m200 package via [aur request #90538](https://lists.archlinux.org/archives/list/aur-requests@lists.archlinux.org/message/H7CRJ6BSIFBIPZRASKSZ5U2UPF2X2UY7/) | pkgbuild · bash |
 | [sentinelguard](https://github.com/mighty-baseplate/zeek-threat-hunting-demo) — real-time soc threat detection: zeek → elk, iptables auto-response · 🥇 cyberquest 2025 | shell · zeek · elk |
 
 **android — live on google play**
