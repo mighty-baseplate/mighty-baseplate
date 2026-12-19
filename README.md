@@ -19,8 +19,8 @@ on the side i build and ship android apps.
 
 | project | stack |
 |---|---|
-| [aur/epson-inkjet-printer-m105](https://aur.archlinux.org/packages/epson-inkjet-printer-m105) — maintainer of the arch user repository package for a driver the official channels dropped | pkgbuild · bash |
 | [minilang-compiler](https://github.com/mighty-baseplate/minilang-compiler) — six-phase compiler for a c-like language: lex → parse → semantic → tac → optimize → codegen, with a graphviz parse-tree visualizer | c · flex · bison |
+| [epson-m105-aur](https://github.com/mighty-baseplate/epson-m105-aur) — packaged the epson m105 printer driver for the arch user repository after official channels dropped it (since merged into another package) | pkgbuild · bash |
 | [sentinelguard](https://github.com/mighty-baseplate/zeek-threat-hunting-demo) — real-time soc threat detection: zeek → elk, iptables auto-response · 🥇 cyberquest 2025 | shell · zeek · elk |
 
 **android — live on google play**
