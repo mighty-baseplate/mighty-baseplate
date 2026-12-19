@@ -20,6 +20,7 @@ on the side i build and ship android apps.
 | contribution | area |
 |---|---|
 | [libreswan](https://github.com/libreswan/libreswan/commit/1dac27eda5b74ed026026a09b69ff394e18e562b) — pluto now logs the connection kind when a connection is loaded (`added oriented IKEv2 template connection`). closes [#3039](https://github.com/libreswan/libreswan/issues/3039); expected output updated across the kvm testsuite · merged dec 2026 | c · ipsec / ike |
+| [epson-m105-aur](https://github.com/mighty-baseplate/epson-m105-aur) — wrote and published the arch user repository package for the epson m105 printer driver; consolidated by arch staff into the main epson m100/m105/m200 package via [aur request #90538](https://lists.archlinux.org/archives/list/aur-requests@lists.archlinux.org/message/H7CRJ6BSIFBIPZRASKSZ5U2UPF2X2UY7/) | pkgbuild · bash |
 
 more [in review](https://github.com/libreswan/libreswan/pulls?q=is%3Apr+author%3Amighty-baseplate).
 
@@ -28,7 +29,6 @@ more [in review](https://github.com/libreswan/libreswan/pulls?q=is%3Apr+author%3
 | project | stack |
 |---|---|
 | [minilang-compiler](https://github.com/mighty-baseplate/minilang-compiler) — six-phase compiler for a c-like language: lex → parse → semantic → tac → optimize → codegen, with a graphviz parse-tree visualizer | c · flex · bison |
-| [epson-m105-aur](https://github.com/mighty-baseplate/epson-m105-aur) — wrote and published the arch user repository package for the epson m105 printer driver; consolidated by arch staff into the main epson m100/m105/m200 package via [aur request #90538](https://lists.archlinux.org/archives/list/aur-requests@lists.archlinux.org/message/H7CRJ6BSIFBIPZRASKSZ5U2UPF2X2UY7/) | pkgbuild · bash |
 | [sentinelguard](https://github.com/mighty-baseplate/zeek-threat-hunting-demo) — real-time soc threat detection: zeek → elk, iptables auto-response · 🥇 cyberquest 2025 | shell · zeek · elk |
 
 **android — live on google play**
