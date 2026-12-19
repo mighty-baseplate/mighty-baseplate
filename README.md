@@ -1,6 +1,6 @@
 # Atharva Jain
 
-Systems & Linux · B.Tech CSE (KL University, Hyderabad), Class of 2028 · **Libreswan contributor**
+Systems & Linux · B.Tech CSE (KL University, Hyderabad), Class of 2028
 
 `Hyderabad, India` · [Portfolio](https://mighty-baseplate.github.io) · [LinkedIn](https://www.linkedin.com/in/jainatharva/) · [Email](mailto:thisisjn.atharva@gmail.com)
 
