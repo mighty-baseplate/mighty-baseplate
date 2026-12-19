@@ -63,4 +63,4 @@ I write C and work close to the operating system: upstream open source, Linux pa
 
 - **1st Place, CyberQuest 2025** — SentinelGuard
 - **1st Place, Frontend Development Hackathon**, KL University (2025) — Roleplay-Simulator
-- **Certifications** — [MongoDB Associate Developer](https://www.credly.com/go/TlWlgX7q) · AWS Certified Cloud Practitioner · Microsoft Azure AI Fundamentals (AI-900)
+- **Certifications** — [MongoDB Associate Developer](https://www.credly.com/go/TlWlgX7q) · [AWS Certified Cloud Practitioner](https://cp.certmetrics.com/amazon/en/public/verify/credential/e49fddfd666241d5ae23347b4ad093a1) · [Microsoft Azure AI Fundamentals (AI-900)](https://learn.microsoft.com/en-us/users/atharvajain-0795/credentials/e6eb2c6384ca42b8)
