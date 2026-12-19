@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=4000&pause=1200&color=6C7086&center=true&vCenter=true&width=420&lines=systems+%2F+linux+%2F+c;working+towards+kernel+engineering;shipping+android+apps+on+the+side" alt="" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=4000&pause=1200&color=6C7086&center=true&vCenter=true&width=420&lines=systems+%2F+linux+%2F+c;contributor+to+libreswan;working+towards+kernel+engineering" alt="" />
 </div>
 
 <br/>
 
 **atharva jain** &nbsp;·&nbsp; cse @ klh university, hyderabad &nbsp;·&nbsp; class of 2028
 
-systems + linux person. writing c, packaging for linux, learning how things work underneath.  
+systems + linux person. writing c, contributing upstream, learning how things work underneath.  
 on the side i build and ship android apps.
 
 <br/>
@@ -14,6 +14,14 @@ on the side i build and ship android apps.
 `c` &nbsp; `bash` &nbsp; `kotlin` &nbsp; `python` &nbsp; `typescript` &nbsp; `flex/bison`
 
 ---
+
+**open source**
+
+| contribution | area |
+|---|---|
+| [libreswan](https://github.com/libreswan/libreswan/commit/1dac27eda5b74ed026026a09b69ff394e18e562b) — pluto now logs the connection kind when a connection is loaded (`added oriented IKEv2 template connection`). closes [#3039](https://github.com/libreswan/libreswan/issues/3039); expected output updated across the kvm testsuite · merged dec 2026 | c · ipsec / ike |
+
+more [in review](https://github.com/libreswan/libreswan/pulls?q=is%3Apr+author%3Amighty-baseplate).
 
 **systems**
 
