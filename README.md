@@ -1,52 +1,66 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=4000&pause=1200&color=6C7086&center=true&vCenter=true&width=420&lines=systems+%2F+linux+%2F+c;contributor+to+libreswan;working+towards+kernel+engineering" alt="" />
-</div>
+# Atharva Jain
 
-<br/>
+Systems & Linux · B.Tech CSE (KL University, Hyderabad), Class of 2028 · **Libreswan contributor**
 
-**atharva jain** &nbsp;·&nbsp; cse @ klh university, hyderabad &nbsp;·&nbsp; class of 2028
-
-systems + linux person. writing c, contributing upstream, learning how things work underneath.  
-on the side i build and ship android apps.
-
-<br/>
-
-`c` &nbsp; `bash` &nbsp; `kotlin` &nbsp; `python` &nbsp; `typescript` &nbsp; `flex/bison`
+`Hyderabad, India` · [Portfolio](https://mighty-baseplate.github.io) · [LinkedIn](https://www.linkedin.com/in/jainatharva/) · [Email](mailto:thisisjn.atharva@gmail.com)
 
 ---
 
-**open source**
+### Focus
 
-| contribution | area |
-|---|---|
-| [libreswan](https://github.com/libreswan/libreswan/commit/1dac27eda5b74ed026026a09b69ff394e18e562b) — pluto now logs the connection kind when a connection is loaded (`added oriented IKEv2 template connection`). closes [#3039](https://github.com/libreswan/libreswan/issues/3039); expected output updated across the kvm testsuite · merged dec 2026 | c · ipsec / ike |
-| [epson-m105-aur](https://github.com/mighty-baseplate/epson-m105-aur) — wrote and published the arch user repository package for the epson m105 printer driver; consolidated by arch staff into the main epson m100/m105/m200 package via [aur request #90538](https://lists.archlinux.org/archives/list/aur-requests@lists.archlinux.org/message/H7CRJ6BSIFBIPZRASKSZ5U2UPF2X2UY7/) | pkgbuild · bash |
-
-more [in review](https://github.com/libreswan/libreswan/pulls?q=is%3Apr+author%3Amighty-baseplate).
-
-**systems**
-
-| project | stack |
-|---|---|
-| [minilang-compiler](https://github.com/mighty-baseplate/minilang-compiler) — six-phase compiler for a c-like language: lex → parse → semantic → tac → optimize → codegen, with a graphviz parse-tree visualizer | c · flex · bison |
-| [sentinelguard](https://github.com/mighty-baseplate/zeek-threat-hunting-demo) — real-time soc threat detection: zeek → elk, iptables auto-response · 🥇 cyberquest 2025 | shell · zeek · elk |
-
-**android — live on google play**
-
-| project | stack |
-|---|---|
-| [kulpakji](https://play.google.com/store/apps/details?id=com.pentanovel.kulpakji) — app for the kulpakji jain tirth. solo-built: app + react admin panel | kotlin · compose · firebase |
-| [jain tirth darshan](https://play.google.com/store/apps/details?id=com.pentanovel.jaintirth) — darshan, aarti timings, events and yatra guides for shwetambar jain tirths | kotlin |
-
-**other**
-
-| project | stack |
-|---|---|
-| [roleplay-simulator](https://github.com/mighty-baseplate/Roleplay-Simulator) — ai roleplay chat · 🥇 frontend hackathon | typescript |
-| [face-tracking](https://github.com/mighty-baseplate/Face-tracking) — pan-tilt camera that follows a face (opencv + arduino) | python |
+I write C and work close to the operating system: upstream open source, Linux packaging, compilers and network security. I'm working towards kernel engineering, and I build and ship Android apps on the side.
 
 ---
 
-<div align="center">
-  <a href="https://mighty-baseplate.github.io">portfolio</a>
-</div>
+### Open Source
+
+**Libreswan** — IPsec VPN for Linux · `Oct 2026 – Dec 2026` · **Merged**
+- Fixed [#3039](https://github.com/libreswan/libreswan/issues/3039) so the pluto IKE daemon logs each connection's kind (`added oriented IKEv2 template connection`).
+- Updated expected output across 2,100+ test files, ran the full KVM testsuite and revised the patch through maintainer review. Credited in the v5.5 release notes. [Merge commit ↗](https://github.com/libreswan/libreswan/commit/1dac27eda5b74ed026026a09b69ff394e18e562b) · [More in review ↗](https://github.com/libreswan/libreswan/pulls?q=is%3Apr+author%3Amighty-baseplate)
+
+**Arch User Repository (AUR)** — Package Author · `Feb 2026 – Dec 2026`
+- Wrote and published the Arch Linux package for Epson's M105 printer driver ([epson-m105-aur](https://github.com/mighty-baseplate/epson-m105-aur)).
+- Consolidated by Arch staff into the main Epson M100/M105/M200 driver package through [AUR request #90538](https://lists.archlinux.org/archives/list/aur-requests@lists.archlinux.org/message/H7CRJ6BSIFBIPZRASKSZ5U2UPF2X2UY7/).
+
+---
+
+### Experience
+
+**Software Development Intern — Toshiba Transmission & Distribution Systems (India)** `Aug 2026 – Sep 2026 · Hyderabad`
+- Built, in a team of four, an internal HR recruitment platform covering approvals, sourcing, interviews, feedback and reports in one auditable system.
+- Designed on-premises resume ranking (TF-IDF plus EmbeddingGemma via Ollama) on a BullMQ queue, and detected hidden-text prompt injection in uploaded resumes.
+
+**Computer Vision Intern — Besquare Technologies** `Jun 2026 – Jul 2026 · Hyderabad`
+- Built a pan-tilt camera that keeps a face centred, with OpenCV + MediaPipe for vision and Arduino firmware in C++ for the servos. [Face-tracking ↗](https://github.com/mighty-baseplate/Face-tracking)
+
+---
+
+### Projects
+
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| [**minilang-compiler**](https://github.com/mighty-baseplate/minilang-compiler) | Six-phase compiler for a C-like language, from lexing to optimised code, with a Graphviz parse-tree visualiser and CI | `C` `flex` `bison` |
+| [**SentinelGuard**](https://github.com/mighty-baseplate/zeek-threat-hunting-demo) | Real-time SOC threat detection: Zeek → ELK, with iptables auto-response | `Zeek` `ELK` `Bash` |
+| [**Kulpakji**](https://play.google.com/store/apps/details?id=com.pentanovel.kulpakji) | Android app for the Kulpakji Jain tirth, live on Google Play; built solo, plus a React admin panel | `Kotlin` `Compose` `Firebase` |
+| [**Jain Tirth Darshan**](https://play.google.com/store/apps/details?id=com.pentanovel.jaintirth) | Four-language directory of Shwetambar Jain tirths, live on Google Play | `Kotlin` `Firebase` |
+| [**Roleplay-Simulator**](https://github.com/mighty-baseplate/Roleplay-Simulator) | Chat with AI characters that have their own voice and personality | `TypeScript` |
+
+---
+
+### Tech Stack
+
+| Domain | Stack |
+| :--- | :--- |
+| **Systems** | `C` `Linux` `GDB` `Bash` `flex/bison` `PKGBUILD` |
+| **Networking & Security** | `IPsec/IKEv2` `Zeek` `ELK` `iptables` |
+| **Backend** | `Python` `FastAPI` `Node.js` `Express` `SQL Server` `Redis` |
+| **Mobile & Web** | `Kotlin` `Jetpack Compose` `Firebase` `React` `TypeScript` |
+| **Tools** | `Git` `Docker` `GitHub Actions` |
+
+---
+
+### Achievements
+
+- **1st Place, CyberQuest 2025** — SentinelGuard
+- **1st Place, Frontend Development Hackathon**, KL University (2025) — Roleplay-Simulator
+- **Certifications** — AWS Certified Cloud Practitioner · Microsoft Azure AI Fundamentals (AI-900)
