@@ -53,7 +53,7 @@ I write C and work close to the operating system: upstream open source, Linux pa
 | :--- | :--- |
 | **Systems** | `C` `Linux` `GDB` `Bash` `flex/bison` `PKGBUILD` |
 | **Networking & Security** | `IPsec/IKEv2` `Zeek` `ELK` `iptables` |
-| **Backend** | `Python` `FastAPI` `Node.js` `Express` `SQL Server` `Redis` |
+| **Backend** | `Python` `FastAPI` `Node.js` `Express` `SQL Server` `MongoDB` `Redis` |
 | **Mobile & Web** | `Kotlin` `Jetpack Compose` `Firebase` `React` `TypeScript` |
 | **Tools** | `Git` `Docker` `GitHub Actions` |
 
@@ -63,4 +63,4 @@ I write C and work close to the operating system: upstream open source, Linux pa
 
 - **1st Place, CyberQuest 2025** — SentinelGuard
 - **1st Place, Frontend Development Hackathon**, KL University (2025) — Roleplay-Simulator
-- **Certifications** — AWS Certified Cloud Practitioner · Microsoft Azure AI Fundamentals (AI-900)
+- **Certifications** — [MongoDB Associate Developer](https://www.credly.com/go/TlWlgX7q) · AWS Certified Cloud Practitioner · Microsoft Azure AI Fundamentals (AI-900)
