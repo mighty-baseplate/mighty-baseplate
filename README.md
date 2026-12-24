@@ -30,6 +30,9 @@ I write C and work close to the operating system: upstream open source, Linux pa
 - Built, in a team of four, an internal HR recruitment platform covering approvals, sourcing, interviews, feedback and reports in one auditable system.
 - Designed on-premises resume ranking (TF-IDF plus EmbeddingGemma via Ollama) on a BullMQ queue, and detected hidden-text prompt injection in uploaded resumes.
 
+**Computer Vision Intern — Besquare Technologies** `Jun 2026 · Hyderabad`
+- Learned computer vision with OpenCV through self-directed work in a short in-office internship. Certificate awarded.
+
 ---
 
 ### Projects
