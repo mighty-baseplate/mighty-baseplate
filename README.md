@@ -30,9 +30,6 @@ I write C and work close to the operating system: upstream open source, Linux pa
 - Built, in a team of four, an internal HR recruitment platform covering approvals, sourcing, interviews, feedback and reports in one auditable system.
 - Designed on-premises resume ranking (TF-IDF plus EmbeddingGemma via Ollama) on a BullMQ queue, and detected hidden-text prompt injection in uploaded resumes.
 
-**Computer Vision Intern — Besquare Technologies** `Jun 2026 – Jul 2026 · Hyderabad`
-- Built a pan-tilt camera that keeps a face centred, with OpenCV + MediaPipe for vision and Arduino firmware in C++ for the servos. [Face-tracking ↗](https://github.com/mighty-baseplate/Face-tracking)
-
 ---
 
 ### Projects
@@ -44,6 +41,7 @@ I write C and work close to the operating system: upstream open source, Linux pa
 | [**Kulpakji**](https://play.google.com/store/apps/details?id=com.pentanovel.kulpakji) | Android app for the Kulpakji Jain tirth, live on Google Play; built solo, plus a React admin panel | `Kotlin` `Compose` `Firebase` |
 | [**Jain Tirth Darshan**](https://play.google.com/store/apps/details?id=com.pentanovel.jaintirth) | Four-language directory of Shwetambar Jain tirths, live on Google Play | `Kotlin` `Firebase` |
 | [**Roleplay-Simulator**](https://github.com/mighty-baseplate/Roleplay-Simulator) | Chat with AI characters that have their own voice and personality | `TypeScript` |
+| [**Face-tracking**](https://github.com/mighty-baseplate/Face-tracking) | Pan-tilt camera that keeps a face centred, with Arduino firmware in C++ for the servos | `Python` `OpenCV` `MediaPipe` |
 
 ---
 
