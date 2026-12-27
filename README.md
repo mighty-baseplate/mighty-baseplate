@@ -16,7 +16,7 @@ I write C and work close to the operating system: upstream open source, Linux pa
 
 **Libreswan** — IPsec VPN for Linux · `Oct 2026 – Dec 2026` · **Merged**
 - Fixed [#3039](https://github.com/libreswan/libreswan/issues/3039) so the pluto IKE daemon logs each connection's kind (`added oriented IKEv2 template connection`).
-- Updated expected output across 2,100+ test files, ran the full KVM testsuite and revised the patch through maintainer review. Credited in the v5.5 release notes. [Merge commit ↗](https://github.com/libreswan/libreswan/commit/1dac27eda5b74ed026026a09b69ff394e18e562b) · [More in review ↗](https://github.com/libreswan/libreswan/pulls?q=is%3Apr+author%3Amighty-baseplate)
+- Updated expected output across 2,100+ test files, ran the full KVM testsuite and revised the patch through maintainer review. Credited in the changelog for v5.5, the next release. [Merge commit ↗](https://github.com/libreswan/libreswan/commit/1dac27eda5b74ed026026a09b69ff394e18e562b) · [More in review ↗](https://github.com/libreswan/libreswan/pulls?q=is%3Apr+author%3Amighty-baseplate)
 
 **Arch User Repository (AUR)** — Package Author · `Feb 2026 – Dec 2026`
 - Wrote and published the Arch Linux package for Epson's M105 printer driver ([epson-m105-aur](https://github.com/mighty-baseplate/epson-m105-aur)).
