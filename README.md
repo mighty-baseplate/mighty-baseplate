@@ -37,14 +37,12 @@ I write C and work close to the operating system: upstream open source, Linux pa
 
 ### Projects
 
-| Project | What it is | Stack |
-| :--- | :--- | :--- |
-| [**minilang-compiler**](https://github.com/mighty-baseplate/minilang-compiler) | Six-phase compiler for a C-like language, from lexing to optimised code, with a Graphviz parse-tree visualiser and CI | `C` `flex` `bison` |
-| [**SentinelGuard**](https://github.com/mighty-baseplate/zeek-threat-hunting-demo) | Real-time SOC threat detection: Zeek → ELK, with iptables auto-response | `Zeek` `ELK` `Bash` |
-| [**Kulpakji**](https://play.google.com/store/apps/details?id=com.pentanovel.kulpakji) | Android app for the Kulpakji Jain tirth, live on Google Play; built solo, plus a React admin panel | `Kotlin` `Compose` `Firebase` |
-| [**Jain Tirth Darshan**](https://play.google.com/store/apps/details?id=com.pentanovel.jaintirth) | Four-language directory of Shwetambar Jain tirths, live on Google Play | `Kotlin` `Firebase` |
-| [**Roleplay-Simulator**](https://github.com/mighty-baseplate/Roleplay-Simulator) | Chat with AI characters that have their own voice and personality | `TypeScript` |
-| [**Face-tracking**](https://github.com/mighty-baseplate/Face-tracking) | Pan-tilt camera that keeps a face centred, with Arduino firmware in C++ for the servos | `Python` `OpenCV` `MediaPipe` |
+- **[minilang-compiler](https://github.com/mighty-baseplate/minilang-compiler)**: six-phase compiler for a C-like language, from lexing to optimised code, with a Graphviz parse-tree visualiser and CI. `C` `flex` `bison`
+- **[SentinelGuard](https://github.com/mighty-baseplate/zeek-threat-hunting-demo)**: real-time SOC threat detection, Zeek → ELK, with iptables auto-response. **1st place, CyberQuest 2025.** `Zeek` `ELK` `Bash`
+- **[Kulpakji](https://play.google.com/store/apps/details?id=com.pentanovel.kulpakji)**: Android app for the Kulpakji Jain tirth, live on Google Play. Built solo, plus a React admin panel. `Kotlin` `Compose` `Firebase`
+- **[Jain Tirth Darshan](https://play.google.com/store/apps/details?id=com.pentanovel.jaintirth)**: four-language directory of Shwetambar Jain tirths, live on Google Play. `Kotlin` `Firebase`
+- **[Roleplay-Simulator](https://github.com/mighty-baseplate/Roleplay-Simulator)**: chat with AI characters that have their own voice and personality. **1st place, KL University frontend hackathon 2025.** `TypeScript`
+- **[Face-tracking](https://github.com/mighty-baseplate/Face-tracking)**: pan-tilt camera that keeps a face centred, with Arduino firmware in C++ for the servos. `Python` `OpenCV` `MediaPipe`
 
 ---
 
